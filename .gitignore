@@ -1,0 +1,51 @@
+# macOS
+.DS_Store
+
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+.env.*
+
+# Build and packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Coverage and test outputs
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+pytest-cache/
+.pytest_cache/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# IDE/editor settings
+.idea/
+.vscode/
+*.code-workspace
+
+# OS generated files
+Thumbs.db
+Desktop.ini
+
+# Data artifacts (adjust as needed)
+data/
+datasets/
+
+
